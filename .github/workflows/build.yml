@@ -22,7 +22,6 @@ jobs:
 
       - name: Build APK
         run: |
-          cd NOVA
           chmod +x gradlew
           ./gradlew assembleDebug
 
